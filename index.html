@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced css Showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+
+    <div class="container">
+        <h1>Advanced CSS Functions Showcase</h1><hr>
+        <h2>1. Color Functions</h2><hr>
+        <p>Dynamically manipulate colors directly in CSS. Here we use color-mix().</p>
+        <div class="color-functions">
+            <div class="c1">Base: #3498db</div>
+            <div class="c2"><span class="color-mix">color-mix(..., white 30%)</span></div>
+
+        </div>
+
+       
+        <div class="Maths-function">
+            <h2>2. Math Functions</h2><hr>
+            <p>Perform calculations for sizes, lengths, and more. Here we uses <span class="calc">calc() and clamp().</span></span> p>
+<br>
+                <div class="maths-box-container">
+                    <div class="math-box">
+                        My width is calc(100% - 100px)
+                    </div>
+
+
+                </div><br><br>
+
+                  <div class="clamp-box">
+                    <p>My font size is responsive using clamp().
+                         Resize your browser!</p>
+                </div><br>
+
+                <div class="transformation-function">
+                    <h2>3. Transformation Functions</h2><hr>
+                    <p>Move, rotate, and scale elements. Hover over the boxes below.</p><br>
+
+                    <div class="transformation-grid">
+                        <div class=" transform1  box1">Translate</div>
+                        <div class=" rotate box2">Rotate</div>
+                        <div class=" scale box3">scale</div>
+                        <div class=" combo box4">combo</div>
+                    </div>
+
+                </div><br>
+
+                <div class=" Shape-Geometry-Functions">
+                    <h2>4. Shape & Geometry Functions</h2><hr>
+                    <p>Create non-rectangular shapes for clipping and text flow.</p><br>
+                    <div class="shape-grid">
+                        <div class="cliped-box"><strong>clip-path: polygon(...)</strong>
+                        </div>
+
+                       <div>
+                         <div class="shape-float">
+                            <p>This text flows around a circular shape created with shape-outside: circle(). It allows for more interesting and magazine-like layouts where text wraps around complex shapes instead of just simple boxes.</p>
+                        </div>
+                       </div>
+                    </div>  
+
+                </div><br>
+
+                <div class="filter-functions">
+                        <h2>5.Filter functions</h2>
+                        <p>Apply graphical effects like blur, grayscale, and sepia. Hover to see the original.</p>
+                        <div class="filter-grid">
+                            <img src="./assets/237-200x200.jpg" alt="dog" class="filter-blur">
+                            <img src="./assets/1062-200x200.jpg" alt="dog" class="filter-grayscale">
+                            <img src="./assets/1025-200x200.jpg" alt="dog" class="filter-sepia">
+
+                        </div>
+
+                    </div><br>
+
+
+                    <div class="Gradient-function">
+                        <h2>6. Gradient-function</h2><hr>
+                        <p>Create smooth transitions between two or more specified colors.</p>
+
+                        <div class="gradient-functions-box">
+                            <div class="linear  ">linear</div>
+                            <div class="radial  ">radial</div>
+                            <div class="conical ">conical</div>
+                        </div>
+
+                    </div><br>
+
+                    <div class=" String & Attribute Functions">
+                        <h2>7. String & Attribute Functions</h2><hr>
+                        <p>Use element attributes directly in your CSS, perfect for tooltips.</p>
+                        <div class="string"><p>Hover over this <span class="trigger">highlighted text</span> to see the attr() function in action.</p></div>
+                    </div>
+
+        </div>
+        
+    </div>
+     </section>
+</body>
+</html>
+
+

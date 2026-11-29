@@ -1,0 +1,236 @@
+body{
+    font-family: sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    } 
+
+    .container{
+         background-color: white;
+    width: 950px;
+    padding: 80px;
+    border-radius: 10px;
+
+    }
+
+    .color-functions{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        align-content: center;
+        gap: 10px;
+         
+        
+
+    }
+
+    .c1{
+        background-color: #3498db;
+        display: flex;
+        padding: 30px;
+        width: 400px;
+        border-radius: 10px;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: white;
+
+    }
+
+    .c2{
+        background-color: color-mix(in srgb, #3498db, white 30%);
+        border-radius: 10px;
+        padding: 30px;
+        width: 400px;
+        color: white;
+
+    }
+
+    .color-mix{
+        background-color: rgb(242, 234, 234);
+        font-weight: bold;
+        padding: 3px;
+        border-radius: 10px;
+        width: 20px;
+        
+    }
+
+    .calc{
+        background-color: #b4b0b0;
+    }
+
+    .maths-box-container{
+         background: #f0f0f0;
+  padding: 10px;
+
+
+
+    }
+
+    .math-box{
+       width: calc(100% - 100px);
+  background: #e74c3c;
+  color: white;
+  padding: 20px;
+  text-align: center;
+    }
+
+.clamp-box{
+    
+    padding: 30px;
+    font-size: clamp(1rem, 4vw, 2.5rem);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color:green
+}
+
+.transformation-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+     gap: 10px;
+    
+
+}
+
+.transform1,.rotate,.scale,.combo{
+    height: 100px;
+  background-color: #9b59b6;
+  color: white;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+}
+
+.box1:hover{
+    cursor: pointer;
+}
+
+.transform1:hover{
+    transform: translatex(10px ) ;
+}
+
+.box2:hover{
+    transform: rotate(15deg);
+}
+
+.scale:hover{
+    transform: scaleX(1.15);
+
+}
+
+.combo:hover{
+    transform:translatex(10px )  rotate(15deg) scaleX(1.15)  ;
+}
+
+.shape-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.cliped-box{
+    height: 150px;
+  background: linear-gradient(45deg, #f39c12, #d35400);
+  color: white;
+  display: grid;
+  place-items: center;
+  clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+}
+
+.shape-float{
+    width: 120px;
+    height: 120px;
+    float: left;
+    margin-right:15px ;
+    background-color: #3498db;
+    shape-outside: circle(50%);
+    clip-path: circle(50%);
+}
+
+
+
+   
+
+
+
+.filter-grid{
+    
+     display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.filter-grid img{
+    width: 100%;
+    border-radius: 10px;
+    transition: filter 0.3sec ease ;
+}
+
+.filter-grid img:hover{
+    filter: none;
+    cursor: pointer;
+}
+
+.filter-blur{
+    filter: blur(4px);
+
+}
+
+.filter-grayscale {
+  filter: grayscale(100%);
+}
+.filter-sepia {
+  filter: sepia(100%);
+}
+
+.gradient-functions-box{
+    display: grid;
+     grid-template-columns: repeat(3, 1fr);
+    padding:40px ;
+     gap: 15px;
+     
+
+}
+
+.linear{
+    background: linear-gradient(to right, #8e44ad, #3498db);
+    padding: 40px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    border-radius: 5px;
+}
+
+.radial{
+    background: radial-gradient(circle, #2ecc71, #27ae60);
+    padding: 40px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+     border-radius: 5px;
+}
+
+.conical{
+    background: conic-gradient(from 45deg, #e74c3c, #f1c40f, #e74c3c);
+    padding: 40px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+     border-radius: 5px;
+}
+
+.trigger{
+    text-decoration: underline dashed #007bff;
+  position: relative;
+  cursor: help;
+}
+
